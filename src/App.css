@@ -13,11 +13,13 @@
 }
 
 .profile-card {
-  background-color: #b8d2ef;
+  background-color: rgba(200, 222, 247, 0.88);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
   width: 340px;
   padding: 30px;
-  border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(30, 58, 95, 0.16);
   text-align: center;
 }
 
