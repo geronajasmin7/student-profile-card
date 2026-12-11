@@ -5,9 +5,9 @@ function App() {
   const [isEditing, setIsEditing] = useState(false);
   const [profilePic, setProfilePic] = useState<string | null>(null);
   const [student, setStudent] = useState({
-    name: 'Alex Rivera',
+    name: 'IvyGel Quezada',
     id: '2026-00640',
-    course: 'BS Computer Science',
+    course: 'BS Criminology',
     yearLevel: '3rd Year',
   });
 
